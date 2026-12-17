@@ -354,6 +354,11 @@ h1,.eq{color:var(--primary)}
 /* Google Flow 그림 (원본: images 폴더, 여기에는 줄인 JPEG를 넣어 파일 하나로 동작) */
 .hero.photo{background:#cfeefb var(--img-banner) center bottom/cover no-repeat;min-height:clamp(240px,46vw,400px);padding:30px 16px 0}
 .hero.photo .scene,.hero.photo .sunny{display:none}
+/* 시작 화면 영상 배너: 영상이 준비되기 전·실패 시에는 소풍 그림이 그대로 보임 */
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+.hero.photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,0) 45%)}
+@media (prefers-reduced-motion:reduce){.hero-video{display:none}}
 .hero.photo .display{font-size:clamp(2.8rem,11vw,5.2rem)}
 .cele{width:100%;max-width:520px;aspect-ratio:16/9;max-height:min(38vw,190px);margin:2px auto 0;border-radius:24px;
   background:var(--img-cele) center 70%/cover no-repeat;box-shadow:var(--shadow)}
@@ -385,6 +390,7 @@ h1,.eq{color:var(--primary)}
     <span class="eyebrow right">작은 성공이<br>큰 자신감으로</span>
   </header>
   <div class="hero photo">
+    <video class="hero-video" src="images/intro.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
     <span class="sunny" aria-hidden="true"></span>
     <div class="scene" aria-hidden="true">
       <span class="tree r1"></span><span class="tree r2"></span><span class="tree r3"></span><span class="tree r4"></span>
