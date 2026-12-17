@@ -5,7 +5,7 @@
 - 기획: 특수교사(교직 20년차) + Claude
 - 개발 방식: 바이브코딩 (Claude와 대화하며 단계별 구현)
 - 구현 파일: `addition-friends-standalone.html` (단일 파일 웹앱, 로그인·서버·데이터베이스 없음. 그림도 파일 안에 들어 있음)
-- 배포: GitHub `mine830111-ops/mine8301`(main) → Vercel 자동 배포, 주소 https://mine8301-7c34.vercel.app (`vercel.json`이 첫 화면을 앱 파일로 연결). 링크 공유 미리보기용 오픈그래프 태그 포함(그림: `images/banner_2.png`)
+- 배포: GitHub `mine830111-ops/mine8301`(main) → Vercel 자동 배포, 주소 https://mine8301-7c34.vercel.app (`vercel.json`이 첫 화면을 앱 파일로 연결). 링크 공유 미리보기용 오픈그래프 태그 포함(그림: `images/og-image.jpg`, 1200×630)
 - 그림 원본: `images/` 폴더 (Google Flow로 만든 그림 6장, 6.5 참고)
 
 ---
@@ -381,3 +381,4 @@ v1.x는 한 자리 덧셈(받아올림 없음) 한 가지뿐이라 단조로웠�
 | v2.1 | 2026-12-17 | 앱 이름 변경: 「덧셈 친구」 → 「수학 친구」(브라우저 탭 제목, 시작 화면 머리말·큰 제목). 시작 화면 작은 글 "세고 · 더하고 · 즐기고" → "세고 · 풀고 · 즐기고". 파일 이름과 저장 키(addition-friends:…)는 기존 기록 유지를 위해 그대로 둠. 결과물은 GitHub 저장소(mine830111-ops/mine8301)에 올림 |
 | v2.1 | 2026-12-17 | Vercel 배포 연결: GitHub main에 푸시하면 https://mine8301-7c34.vercel.app 에 자동 배포. `vercel.json` 추가 |
 | v2.1 | 2026-12-17 | 오픈그래프·트위터 카드·설명 태그 추가: 카카오톡·밴드 등에 링크를 공유하면 소풍 그림(banner_2), 제목 "수학 친구 - 천천히 배우는 1학년 수학", 13가지 활동 소개가 미리보기로 보임 |
+| v2.1 | 2026-12-17 | 공유 미리보기 전용 그림 `images/og-image.jpg`(1200×630, 소풍 그림 위에 "수학 친구" 제목과 주황 띠) 제작, og:image를 이 그림으로 교체(secure_url·type·크기 포함) |
